@@ -18,6 +18,10 @@ An interactive Power BI dashboard analysing retail store sales performance acros
 | Units sold | 2,40,042 |
 | Tools | Power BI, DAX, Power Query, SQL, Microsoft Excel |
 
+## Demo video
+
+▶️ [Watch the dashboard demo video](video/nextgen-retail-dashboard-demo.mp4)
+
 ## Business questions
 
 - How are sales and profit performing across stores, cities and regions?
@@ -79,6 +83,7 @@ An interactive Power BI dashboard analysing retail store sales performance acros
 
 ```text
 dashboard/            Dashboard screenshots
+video/                Dashboard demo video
 README.md             Project documentation
 VIDEO_DESCRIPTION.md  Ready-to-use dashboard demo video description
 ```
